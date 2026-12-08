@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}<section class="auth card"><p class="eyebrow">CLOUDPLAY ACCOUNT</p><h1>{{ mode }}</h1><form method="post">
+<label>Username</label><input name="username" required minlength="3" placeholder="Enter username">
+<label>Password</label><input name="password" type="password" required minlength="6" placeholder="At least 6 characters">
+<button class="btn full">{{ mode }}</button></form><p class="muted">{% if mode == 'Login' %}New here? <a href="/register">Create an account</a>{% else %}Already registered? <a href="/login">Login</a>{% endif %}</p>
+<p class="small">Demo administrator: username <b>admin</b>, password <b>admin123</b>.</p></section>{% endblock %}
